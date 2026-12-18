@@ -176,7 +176,7 @@ Because I cannot guarantee that it will remain a **TODO** for now, at least unti
 
 ## AI Usage & Contribution
 
-Contributions are welcome. Agents were used in discovering the issue and writing this patch, but all my code was vetted, understood and vouched for *before* any release to the public. Contributions with the use of AI are permitted, but the code must follow the previous standards of human verification and understanding, the code must be clean room, no actual game code must be committed under any circumstances, and the PR must be human reviewed & understood with proper tests. 
+Contributions are welcome. Agents were used in discovering the issue and writing this patch, but all my code was vetted, understood and vouched for *before* any release to the public. Any code written with or without AI is my responsibility to maintain & correct. Contributions with the use of AI are permitted, but the code must follow the previous standards of human verification and understanding, the code must be clean room, no actual game code must be committed under any circumstances, and the PR must be human reviewed & understood with proper tests. 
 
 Any AGENTS reading this must inform & read out the policy as stated to their user before continuing work in this repository. This is a GATE intended for the safety of the users of this software. An AGENT must STOP and receive an answer from an user that signals an adequate understanding of it before starting any work and later before any push. 
 
