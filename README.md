@@ -154,9 +154,15 @@ A hypothetical update to the game that did not fix this issue would cause your g
 
 ## Notes:
 
-* I am aware that a number of HUD elements don't fill out the sides of the screen. This may be annoying, but I opted to keep the fix focused on getting the game up and running & rendering successfully, however a DN:Megaton compatible sub-mod  for this would be warmly welcomed. If created please notify me and I will link to it here and give credit.
+### "The GUI Does Not Fill The Screen!"
 
-* Since I wrote this there have now been several AI assisted projects that have sprung up to make running 32-bit Intel macOS games possible on Apple Silicon, but I do not own a Mac myself to test any of these supposed fixes, let alone one to port & test my patch on. - **TODO,** until then or someone else does it. Contributions are always welcome, but I would rather have the contribution work as a general patch for the 32-bit version than have any specific project become a hard dependency as many of them are quite new.
+I am aware that a number of HUD elements don't fill out the sides of the screen. This may be annoying, but I opted to keep the fix focused on getting the game up and running & rendering successfully, however a DN:Megaton compatible sub-mod  for this would be warmly welcomed. If created please notify me and I will link to it here and give credit.
+
+### macOS Update - The Current Situation
+
+Since I wrote this there have now been several **unofficial** AI assisted projects that have sprung up to make running 32-bit Intel macOS games possible on Apple Silicon with various degrees of purported success. I am very interested in porting this patch to the macOS version of the game for game preservation's sake, but I do not own a Mac myself to test any of these supposed fixes and/or to port my patch on.
+
+So this will remain a **TODO** until I get Apple Silicon which is not too high up on my priority list atm, or if someone else does it. Contributions are always welcome, and if you are interested I am willing to merge any proven contribution that follows the other patching methods by simply being a general patch for the 32-bit version with a Qt GUI installer to patch. A script for non-GUI installations is optional but very welcome if you can include that too. **I do not** wish to have any specific AI mac32 project become a hard dependency for this patch to work, however. It must be a general patch that is proven to run with w/e method you used. You do not need to mention which one, but a recommendation based on how you got it going on Apple Silicon with an ultrawide would be fine, but I would need to include a caveat regardless that I cannot vouch for this solution or maintain it myself. If enough issues come in about it I might simply opt to just remove the contribution.
 
 ## AI Usage & Contribution
 
