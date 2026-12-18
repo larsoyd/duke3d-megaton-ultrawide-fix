@@ -58,7 +58,7 @@ The installers are on the [releases page](https://github.com/larsoyd/duke3d-mega
 
 ### Windows
 
-Download `DukeNukem3D-Megaton-UltrawideFix-1.1.1.exe` and run it. The installer isn't signed, so Windows may show a "Windows protected your PC" box. Choose More info, then Run anyway.
+Download `DukeNukem3D-Megaton-UltrawideFix-1.1.1.exe` and run it. The installer isn't signed, so Windows may show a "Windows protected your PC" box.  To proceed choose More info, then Run anyway. - This is a false positive, I welcome the use of [VirusTotal](https://www.virustotal.com/gui/home/upload) if in doubt. If that is not good enough you can vet the source itself, clone it and then use the script to patch your exe manually as noted [down below](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix/edit/main/README.md#windows-2). 
 
 ---
 
