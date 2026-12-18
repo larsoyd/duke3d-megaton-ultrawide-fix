@@ -52,19 +52,19 @@ Any failure is most likely because you are using an **unsupported/modified versi
 
 ## Install
 
-The installers are on the [releases page](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix/releases). The game must not be running when doing this operation.
+The installers are on the [**releases page**](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix/releases). The game must not be running when doing this operation.
 
 ---
 
 ### Windows
 
-Download `DukeNukem3D-Megaton-UltrawideFix-1.1.1.exe` and run it. The installer isn't signed, so Windows may show a "Windows protected your PC" box.  To proceed choose More info, then Run anyway. - This is a false positive, I welcome the use of [VirusTotal](https://www.virustotal.com/gui/home/upload) if in doubt. If that is not good enough you can vet the source itself, clone it and then use the script to patch your exe manually as noted [down below](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix#windows-2). 
+Download `DukeNukem3D-Megaton-UltrawideFix-1.1.1.exe` from the [**releases page**](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix/releases) and run it. The installer isn't signed, so Windows may show a "Windows protected your PC" box.  To proceed choose More info, then Run anyway. - This is a false positive, I welcome the use of [VirusTotal](https://www.virustotal.com/gui/home/upload) if in doubt. If that is not good enough you can vet the source itself, clone it and then use the script to patch your exe manually as noted [down below](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix#windows-2). 
 
 ---
 
 ### Linux
 
-Download `DukeNukem3D-Megaton-UltrawideFix-1.1.1.tar.gz`, extract it and double-click the installer inside. Alternatively, the release also has the installer as a bare `.run` file. Note that a downloaded file is never marked as a program, so to use it mark it first in your file manager (Properties > Permissions) or run:
+Download `DukeNukem3D-Megaton-UltrawideFix-1.1.1.tar.gz` from the [**releases page**](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix/releases), extract it and double-click the installer inside. Alternatively, the release also has the installer as a bare `.run` file. Note that a downloaded file is never marked as a program, so to use it mark it first in your file manager (Properties > Permissions) or run:
 
 ```sh
 chmod +x DukeNukem3D-Megaton-UltrawideFix-1.1.1.run
@@ -117,16 +117,24 @@ cd duke3d-megaton-ultrawide-fix
 
 ### Windows
 
-The PowerShell scripts need nothing extra, they run in the Windows PowerShell that comes with Windows 10 and 11. Without git, use Code > Download ZIP on the repository page and extract it:
+The PowerShell scripts need nothing extra, they run in the Windows PowerShell that comes with Windows 10 and 11. 
+
+Download the git via [ZIP](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix/archive/refs/heads/main.zip) and extract it. Then open your Windows Terminal in the directory you extracted it or the directory itself:
 
 ```powershell
-git clone https://github.com/larsoyd/duke3d-megaton-ultrawide-fix
+# If you didn't open the terminal in the directory itself:
 cd duke3d-megaton-ultrawide-fix
+
+# Then run this to install:
 powershell -ExecutionPolicy Bypass -File .\install.ps1
+
+--
+
+# Run this to uninstall
 powershell -ExecutionPolicy Bypass -File .\uninstall.ps1
 ```
 
-`-ExecutionPolicy Bypass` only applies to that one run and needs no administrator rights. `install.ps1` looks for the game in your Steam libraries, including extra library folders. Give it `-GameDir` with the game folder if it finds more than one copy or none. Like the Linux scripts they don't change the resolution. Reminder: Only handles the Windows executable.
+**NB:** `-ExecutionPolicy Bypass` only applies to that one run and needs no administrator rights. `install.ps1` looks for the game in your Steam libraries, including extra library folders. Give it `-GameDir` with the game folder if it finds more than one copy or none. Like the Linux scripts they don't change the resolution. Reminder: Only handles the Windows executable.
 
 
 ## Troubleshooting
