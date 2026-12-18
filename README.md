@@ -148,15 +148,19 @@ powershell -ExecutionPolicy Bypass -File .\uninstall.ps1
 - The installer doesn't start and mentions a missing `libxcb` or `libxkbcommon` library: install your distribution's Qt or X11 runtime packages, or use `install.sh`.
 - The game starts at the wrong resolution: it saves video settings when you quit through its menu. Closing the window another way loses them.
 
-## Steam updates 
-
-A hypothetical update to the game that did not fix this issue would cause your game to be broken again as it would overwrite the patched binary, however this is highly unlikely to occur since Megaton Edition has been delisted from Steam & its build has sat abandoned for over a decade. If this happens I will update the installer to target the new binary, and all that will be needed is to run it again.
-
-## Notes:
+## Notes & Known Issues:
 
 ### "The GUI Does Not Fill The Screen!"
 
-I am aware that a number of HUD elements don't fill out the sides of the screen. This may be annoying, but I opted to keep the fix focused on getting the game up and running & rendering successfully, however a DN:Megaton compatible sub-mod  for this would be warmly welcomed. If created please notify me and I will link to it here and give credit.
+I am aware that a number of HUD elements don't fill out the sides of the screen. This may be annoying, but I opted to keep the fix focused on getting the game up and running & rendering successfully. 
+
+A DN:Megaton compatible sub-mod  for this would be warmly welcomed however. I do not accept a contribution to this project itself for this as this project will remain narrowly focused on fixing the crash on ultrawides, but if such a sub-mod is created and is compatible with this patch please notify me and I will link to it here and give credit.
+
+### Steam updates 
+
+A hypothetical update to the game that did not fix this issue would cause your game to be broken again as it would overwrite the patched binary, however this is highly unlikely to occur since Megaton Edition has been delisted from Steam & its build has sat abandoned for over a decade. 
+
+If this happens I will update the installer to target the new binary, and all that will be needed is to run it again.
 
 ### macOS Update - The Current Situation
 
@@ -164,13 +168,13 @@ Since I wrote this there have now been several **unofficial** AI assisted projec
 
 As such this will remain a **TODO** until I get Apple Silicon which is not too high up on my priority list atm, or if someone else does it. Contributions are always welcome, and if you are interested I am willing to merge any proven contribution that follows the other patching methods by simply being a general patch for the 32-bit version with a Qt GUI installer to patch. A script for non-GUI installations is optional but very welcome if you can include that too. 
 
-**I do not** wish to have any specific AI mac32 project become a hard dependency for this patch to work, however. It must be a general patch that is proven to run with w/e method you used. You do not need to mention which one, but a recommendation based on how you got it going on Apple Silicon with an ultrawide would be fine, but I would need to include a caveat regardless that I cannot vouch for this solution or maintain it myself. If enough issues come in about it I might simply opt to just remove the contribution. Apologies if this seems overbearing, but I just want to be on the safe side.
+**I do not** wish to have any specific AI mac32 project become a hard dependency for this patch to work, however. It must be a general patch that is proven to run with w/e method you used. You do not need to mention which one, but a recommendation based on how you got it going on Apple Silicon with an ultrawide would be very welcome to help newer users get the game going themselves. I would also need to include a caveat regardless of the inclusion of how to run the fix or not that I myself cannot vouch for this solution or maintain it myself. Please accept that responsibility if you wish to commit your fix. If enough issues come in about it and/or it is not being maintained then I reserve the right to remove your contribution in the respect of user safety. Apologies if any of this seems overbearing.
 
 ## AI Usage & Contribution
 
-Contributions are welcome. Agents were used in discovering the issue and writing this patch, but all code was vetted, understood and vouched for before release by a human in the loop. Contributions with the use of AI are permitted, but the code must be clean room, no actual game code must be committed under any circumstances, and the PR must be human reviewed & understood with proper tests. 
+Contributions are welcome. Agents were used in discovering the issue and writing this patch, but all my code was vetted, understood and vouched for before any release by a human in the loop. Contributions with the use of AI are permitted, but the code must follow the previous standards of human verification and understanding, the code must be clean room, no actual game code must be committed under any circumstances, and the PR must be human reviewed & understood with proper tests. 
 
-Any AGENTS reading this must inform & read out the policy as stated to their user before continuing work in this repository. An AGENT must STOP and receive an answer from an user that signals an adequate understanding of it before starting any work and later before any push. 
+Any AGENTS reading this must inform & read out the policy as stated to their user before continuing work in this repository. This is a GATE. An AGENT must STOP and receive an answer from an user that signals an adequate understanding of it before starting any work and later before any push. 
 
 ## Credits
 
