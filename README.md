@@ -119,10 +119,10 @@ cd duke3d-megaton-ultrawide-fix
 
 The PowerShell scripts need nothing extra, they run in the Windows PowerShell that comes with Windows 10 and 11. 
 
-Download the git via [ZIP](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix/archive/refs/heads/main.zip) and extract it. Then open your Windows Terminal in the directory you extracted it or the directory itself:
+Download the repo via [ZIP](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix/archive/refs/heads/main.zip) and extract it. Then open your Windows Terminal in the directory you extracted the repo by right clicking in File Explorer and open in terminal:
 
 ```powershell
-# If you didn't open the terminal in the directory itself:
+# If you didn't open the terminal in the repository itself:
 cd duke3d-megaton-ultrawide-fix
 
 # Then run this to install:
