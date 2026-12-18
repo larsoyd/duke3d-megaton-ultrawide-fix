@@ -25,7 +25,7 @@ Currently the game crashes or renders with a black screen except for the HUD dep
 
 - Duke Nukem 3D: Megaton Edition from Steam (Steam app 225140, build 610450), either the native **Linux** version or the **Windows** version.
 - The version used on your **Steam Deck/Machine** on **SteamOS** is the **Linux** version unless configured otherwise to run via Proton.
-- The macOS version is **not** supported due to the game itself being 32-bit and thus officially unsupported on modern Macs. - **UPDATE:** Since I wrote this there have now been several AI assisted projects that have sprung up to make this possible, but I do not own a Mac to test & patch the game with them atm. - **TODO,** until then or someone else does it. Contributions are always welcome.
+- The macOS version is **not** supported due to the game itself being 32-bit and thus officially unsupported on modern Macs. - **UPDATE:** Since I wrote this there have now been several AI assisted projects that have sprung up to make running 32-bit Intel macOS games possible on Silicon Macs, but I do not own a Mac myself to test any of them atm let alone port my patch. - **TODO,** until then or someone else does it. Contributions are always welcome.
   
 - On Linux: a 64-bit desktop with glibc 2.28 or newer. This covers Ubuntu 20.04, Debian 10, Fedora 29, SteamOS 3 and anything newer. On Wayland the installer window runs through XWayland.
 - On Windows: 64-bit Windows 10 or 11.
