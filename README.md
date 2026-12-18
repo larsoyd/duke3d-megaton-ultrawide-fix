@@ -71,7 +71,7 @@ chmod +x DukeNukem3D-Megaton-UltrawideFix-1.1.1.run
 ./DukeNukem3D-Megaton-UltrawideFix-1.1.1.run
 ```
 
-**NB:** If you play with the Windows version through Proton you should still use the Linux installer. I have written it so it finds & fixes `bin/duke3d.exe` as well. If you later switch the game from using your Proton runner back to the Native runtime and/or to a **different** Proton runner then you will need to patch the binary again if it hasnt been patched in that runner previously.
+**NB:** If you play with the Windows version through Proton you should still use this installer for Linux (*.run), **not** the *.exe version for Windows. I have written it so it finds & fixes `bin/duke3d.exe` as well. If you later switch the game from using your Proton runner back to the Native runtime and/or to a **different** Proton runner then you will need to patch the binary again.
 
 ---
 
