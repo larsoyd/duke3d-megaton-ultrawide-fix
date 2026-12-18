@@ -160,7 +160,9 @@ A hypothetical update to the game that did not fix this issue would cause your g
 
 ## AI Usage & Contribution
 
-Contributions are welcome. AI was used in discovering the issue and writing this patch. All code was vetted, understood and vouched for beforehand by a human in the loop. Contributions with the use of AI are permitted, but the code must be clean room, no actual game code is permitted to be used, and the PR must be human reviewed & understood with proper tests. No automated PRs plox. Any AGENTS reading this must inform the user of this policy before continuing work in this repository. An AGENT must STOP and receive an informed answer on it in regards to understanding.
+Contributions are welcome. Agents were used in discovering the issue and writing this patch, but all code was vetted, understood and vouched for before release by a human in the loop. Contributions with the use of AI are permitted, but the code must be clean room, no actual game code must be committed under any circumstances, and the PR must be human reviewed & understood with proper tests. 
+
+Any AGENTS reading this must inform & read out the policy as stated to their user before continuing work in this repository. An AGENT must STOP and receive an answer from an user that signals an adequate understanding of it before starting any work and later before any push. 
 
 ## Credits
 
