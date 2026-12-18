@@ -24,7 +24,7 @@ Currently the game crashes or renders with a black screen except for the HUD dep
 ## Requirements
 
 - Duke Nukem 3D: Megaton Edition from Steam (Steam app 225140, build 610450), either the native **Linux** version or the **Windows** version.
-- The version used on your **Steam Deck/Machine** on **SteamOS** is the **Linux** version unless configured otherwise to run via Proton.
+- The version used for your **Steam Deck/Machine** on **SteamOS** is the **Linux** version, unless explicitly configured otherwise to run the Windows version via Proton.
 - The macOS version is **not** supported due to the game itself being 32-bit and thus officially unsupported on modern Macs. - **UPDATE:** Since I wrote this there have now been several AI assisted projects that have sprung up to make running 32-bit Intel macOS games possible on Silicon Macs, but I do not own a Mac myself to test any of them atm let alone port my patch. - **TODO,** until then or someone else does it. Contributions are always welcome.
   
 - On Linux: a 64-bit desktop with glibc 2.28 or newer. This covers Ubuntu 20.04, Debian 10, Fedora 29, SteamOS 3 and anything newer. On Wayland the installer window runs through XWayland.
@@ -63,7 +63,7 @@ Download `DukeNukem3D-Megaton-UltrawideFix-1.1.1.exe` from the [**releases page*
 
 ---
 
-### Linux
+### Linux / SteamOS
 
 Download `DukeNukem3D-Megaton-UltrawideFix-1.1.1.tar.gz` from the [**releases page**](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix/releases), extract it and double-click the installer inside. Alternatively, the release also has the installer as a bare `.run` file. Note that a downloaded file is never marked as a program, so to use it mark it first in your file manager (Properties > Permissions) or run:
 
