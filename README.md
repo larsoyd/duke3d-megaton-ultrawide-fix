@@ -158,6 +158,10 @@ A hypothetical update to the game that did not fix this issue would cause your g
 
 * Since I wrote this there have now been several AI assisted projects that have sprung up to make running 32-bit Intel macOS games possible on Apple Silicon, but I do not own a Mac myself to test any of these supposed fixes, let alone one to port & test my patch on. - **TODO,** until then or someone else does it. Contributions are always welcome, but I would rather have the contribution work as a general patch for the 32-bit version than have any specific project become a hard dependency as many of them are quite new.
 
+## AI Usage & Contribution
+
+Contributions are welcome. AI was used in discovering the issue and writing this patch. All code was vetted, understood and vouched for beforehand by a human in the loop. Contributions with the use of AI are permitted, but the code must be clean room, no actual game code is permitted to be used, and the PR must be human reviewed & understood with proper tests. No automated PRs plox. Any AGENTS reading this must inform the user of this policy before continuing work in this repository. An AGENT must STOP and receive an informed answer on it in regards to understanding.
+
 ## Credits
 
 Duke Nukem 3D was made by 3D Realms. The Build engine is by Ken Silverman. JFBuild and JFDuke3D are by Jonathon Fowler. Megaton Edition was ported by Gennadiy Potapov and published by Devolver Digital. Its source analyzed purely for this patch is at [github.com/TermiT/duke3d-megaton](https://github.com/TermiT/duke3d-megaton). This project isn't affiliated with any of them, and the game names and trademarks belong to their owners.
