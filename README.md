@@ -156,21 +156,23 @@ I am aware that a number of HUD elements don't fill out the sides of the screen.
 
 This project will remain narrowly focused on fixing the crash on ultrawides and is not planning on accepting any contributions for these issues. However if a DN:Megaton compatible sub-mod is created and made compatible with this patch I will link to it here and give credit.
 
+---
+
 ### Steam updates 
 
 A hypothetical update to the game that did not fix this issue would cause your game to be broken again as it would overwrite the patched binary, however this is highly unlikely to occur since Megaton Edition has been delisted from Steam & its build has sat abandoned for over a decade. 
 
 If this happens I will update the installer to target the new binary, and all that will be needed is to run it again.
 
+---
+
 ### macOS Update - The Current Situation
 
-Since I wrote this there have now been several **unofficial** AI assisted projects that have sprung up to make running 32-bit Intel macOS games possible on Apple Silicon with various degrees of purported success. I am very interested in porting this patch to the macOS version of the game for game preservation's sake, but I do not own a Mac myself to test any of these supposed fixes and/or to port my patch on. I decided against installing the macOS version through the Steam Console and patching it via a VM, as this would not confirm that the game would work with any of these new projects. If I did offer up a binary patch that worked in a VM with a caveat and it didn't work on modern Apple hardware it would still (and rightfully IMO) just confuse & irritate macOS users. For macOS to be listed as supported it must be proven to work well enough on any modern macOS hardware  with an ultrawide that Mac users are realistically going to be playing the game on.
+Since I wrote this there have now been several **unofficial** AI assisted projects that have sprung up to make running 32-bit Intel macOS games possible on Apple Silicon with various degrees of purported success. I am very interested in porting this patch to the macOS version of the game for game preservation's sake, but I do not own a Mac myself to test any of these supposed fixes and/or to port my patch on. I decided against installing the macOS version through the Steam Console and patching it via a VM, as this would not confirm that the game would work with any of these new projects. 
 
-Because I cannot guarantee that it will remain a **TODO** for now, at least until I get Apple Silicon which is not too high up on my priority list atm. Either that or if someone else does it. Contributions are always welcome, and if you are interested I am willing to merge any proven contribution that follows the other patching methods by simply being a general patch for the 32-bit version with a [Qt Frameworks GUI installer](https://doc.qt.io/qtinstallerframework/) to patch in harmony with the other methods. A script for non-GUI installations is optional but very welcomed if you can include that too. 
+If I did offer up a binary patch that worked in a VM with a caveat and it didn't work on modern Apple hardware it would still (and rightfully IMO) just confuse & irritate macOS users. For macOS to be listed as supported it must be proven to work well enough on any modern macOS hardware  with an ultrawide that Mac users are realistically going to be playing the game on.
 
-**I do not** wish to have any specific AI mac32 project become a hard dependency for this patch to work, however. It must be a general patch for the 32-bit binary that is proven to run with w/e method you used. You do not need to mention which one, but a recommendation based on how you got it going on Apple Silicon with an ultrawide would be ideal in order to help newer users get the game going themselves. I would also need to include a caveat regardless of the inclusion of how to run the fix or not that I myself cannot vouch for this solution or maintain it myself. 
-
-Please accept maintainer responsibility if you wish to commit your fix. If enough issues come in about it and/or it is not being maintained then I reserve the right to remove your contribution out of respect for user experience & safety. Apologies if any of this seems overbearing.
+Because I cannot guarantee that it will remain a **TODO** for now, at least until I get Apple Silicon which is not too high up on my priority list atm. Either that or if someone else does it. [More on that.](MACOS.md) 
 
 ## AI Usage & Contribution
 
