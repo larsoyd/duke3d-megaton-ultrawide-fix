@@ -25,7 +25,7 @@ Currently the game crashes or renders with a black screen except for the HUD dep
 
 - Duke Nukem 3D: Megaton Edition from Steam (Steam app 225140, build 610450), either the native **Linux** version or the **Windows** version.
 - The version used for your **Steam Deck/Machine** on **SteamOS** is the **Linux** version, unless explicitly configured otherwise to run the Windows version via Proton.
-- The macOS version is **not** supported due to the game itself being 32-bit and thus officially unsupported on modern Macs. - **UPDATE:** Since I wrote this there have now been several AI assisted projects that have sprung up to make running 32-bit Intel macOS games possible on Silicon Macs, but I do not own a Mac myself to test any of them atm let alone port my patch. - **TODO,** until then or someone else does it. Contributions are always welcome.
+- The macOS version is **not** supported due to the game itself being 32-bit and thus *officially* unsupported on modern Macs. This continues to be true for this project and officially, but there are **[UPDATES](https://github.com/larsoyd/duke3d-megaton-ultrawide-fix/#notes)** worth addressing on the more unofficial front of running 32-bit macOS games on modern Apple Silicon.
   
 - On Linux: a 64-bit desktop with glibc 2.28 or newer. This covers Ubuntu 20.04, Debian 10, Fedora 29, SteamOS 3 and anything newer. On Wayland the installer window runs through XWayland.
 - On Windows: 64-bit Windows 10 or 11.
@@ -154,9 +154,9 @@ A hypothetical update to the game that did not fix this issue would cause your g
 
 ## Notes:
 
-I am aware that a number of HUD elements don't fill out the sides of the screen. This may be annoying, but I opted to keep the fix focused on getting the game up and running & rendering successfully, however a DN:Megaton compatible sub-mod  for this would be warmly welcomed. 
+* I am aware that a number of HUD elements don't fill out the sides of the screen. This may be annoying, but I opted to keep the fix focused on getting the game up and running & rendering successfully, however a DN:Megaton compatible sub-mod  for this would be warmly welcomed. If created please notify me and I will link to it here and give credit.
 
-If created please notify me and I will link to it here and give credit.
+* Since I wrote this there have now been several AI assisted projects that have sprung up to make running 32-bit Intel macOS games possible on Apple Silicon, but I do not own a Mac myself to test any of these supposed fixes, let alone one to port & test my patch on. - **TODO,** until then or someone else does it. Contributions are always welcome, but I would rather have the contribution work as a general patch for the 32-bit version than have any specific project become a hard dependency as many of them are quite new.
 
 ## Credits
 
